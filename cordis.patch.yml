@@ -1,0 +1,4 @@
+- insert:
+    - id: paper-skills
+      name: 'dsh-paper-skills'
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "论文检索与引用工具",
+    "description": "把 K-Dense scientific-agent-skills 的两个技能适配为 DSH 原生技能：citation-management 2.3（引用管理）和 paper-lookup 2.4（论文检索）。可用于找论文、核对文献元数据、校验引用、格式化 BibTeX，以及从学术 API 获取带来源信息的记录和全文。脚本通过 DSH 的 Python 在本机运行，公开检索需要联网。Google Scholar 脚本依赖未随包附带的可选 scholarly 包。技能说明本身不授予工具权限；外部数据库可能有遗漏或延迟。"
+  }
+}

@@ -1,0 +1,3 @@
+# DSH host note (local adapter, not upstream text)
+
+On this Windows DSH host, the tool-shell `curl` may exit with code 35 and `schannel: AcquireCredentialsHandle failed` / `SEC_E_NO_CREDENTIALS` before reaching the API. That is a local HTTPS transport failure, not an API result. Prefer the bundled `scripts/paginate.py` for the five APIs it supports. For other raw endpoints, if `curl` fails this way, use the Python interpreter bundled with DSH and its standard-library `urllib.request` to save the raw response bytes to a workspace file, then pass that file to the bundled parser. Still validate HTTP status, response shape, and embedded service errors exactly as described below: HTTP 200 alone does not establish success.

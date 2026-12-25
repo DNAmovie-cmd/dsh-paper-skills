@@ -1,0 +1,51 @@
+{
+  "name": "dsh-paper-skills",
+  "version": "1.0.1",
+  "description": "Adapts K-Dense citation-management and paper-lookup as two native DeepSeek Harness skills.",
+  "license": "MIT",
+  "author": "DNAmovie-cmd (https://github.com/DNAmovie-cmd)",
+  "homepage": "https://github.com/DNAmovie-cmd/dsh-paper-skills#readme",
+  "bugs": {
+    "url": "https://github.com/DNAmovie-cmd/dsh-paper-skills/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DNAmovie-cmd/dsh-paper-skills.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skills",
+    "citation-management",
+    "bibtex",
+    "literature-search"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "node tests/provider.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "docs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "LICENSE-KDENSE.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

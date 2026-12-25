@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Paper Lookup & Citations",
+    "description": "Adds two native DSH skills from K-Dense scientific-agent-skills: citation-management 2.3 and paper-lookup 2.4. Use them to find papers, verify bibliographic metadata, validate citations, format BibTeX, or retrieve provenance-rich records and full text from scholarly APIs. The scripts run locally with DSH's Python; public lookups need network access. Google Scholar search requires the optional scholarly package, which is not bundled. Agent instructions do not grant permissions, and external APIs can be incomplete or stale."
+  }
+}
