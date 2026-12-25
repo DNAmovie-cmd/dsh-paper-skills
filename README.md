@@ -65,7 +65,7 @@ dsh plugin add github:DNAmovie-cmd/dsh-paper-skills
 
 上游部分测试使用模拟 HTTP 和离线文档样本，并不代表逐个实时验证过全部 18 个学术 API。本项目真实联网抽查了 CrossRef DOI 转换、Crossref 分页查询和 OpenAlex 限流诊断；没有完成全部数据源、API key 或机构认证全文的端到端验证。
 
-本地发布前安装验证在 DSH 桌面配置中以本地 bundle 完成，当时的本地临时包名为 `@local/dsh-paper-skills`。公开包的包名、元数据与 manifests 已按公开发布要求调整；发布后应使用公开仓库再做一次干净安装验证，结果会在后续版本记录中更新。
+公开发布前，适配层先在 DSH Runtime `0.3.0-rc.5` 上以临时包名 `@local/dsh-paper-skills` 的本地 bundle 完成安装与加载验证。公开发布后，已从 GitHub Release 匿名下载预构建包并核对 SHA-256，在移除旧本地包后用 DSH Plugin Manager 安装 `dsh-paper-skills@1.0.1`。DSH 的技能目录重新显示两项技能，并从新安装副本再次完成 CrossRef DOI → BibTeX 实测。
 
 ## 许可、归属与引用
 
